@@ -1,0 +1,280 @@
+# How to contribute to PopSauce
+
+Website: https://jklm.fun/
+
+Discord server: https://discord.gg/xfKHS2svzq
+
+# Steps
+
+* [[The format of the question|https://github.com/Staxyy/test/wiki/_new#format]]
+
+# Format
+
+PopSauce questions are JSON formatted, which is a key-value system (meaning that there is a value un each key). Here is an exemple :
+
+```
+{  
+  "prompt": "What movie is this taken from?",  
+  "text": null,  
+  "source": [
+    "1917"
+  ],
+  "shorthand": [],
+  "details": "",
+  "submitter": "Tom",
+  "tags": [
+    "Medium",
+    "Mainstream",
+    "Movies"
+  ]
+}
+```
+
+In this exemple, the keys are : `prompt, text, source, shorthand, details, submitter and tags`. Each one has its own use :
+
+* `prompt` : The question
+* `text` : The question type (picture or text)
+* `source` : The answer(s)
+* `shorthand` : The acronyms or shorter answers (when enabled)
+* `details` : An anecdote or an information
+* `submitter` : The name of whoever submitted the question
+* `tags` : The question’s tags (Movies, Music, etc...)
+
+Each value has to be formatted in a specific way and JSON is very strict about it, each character matters.
+
+Here, we have two types of values: `string` and `tables of string`
+
+Here is a `string`:
+
+```
+"What movie is this taken from?"
+```
+
+Here is a s`tring table` :
+
+```
+[
+    "Medium",
+    "Mainstream",
+    "Movies"
+]
+```
+
+So in a table of string, you have multiple string. But be careful : commas, quotation marks and brackets are very important, do not forget about those.
+
+There you can find the type of value for each key in a popsauce question :
+
+* `prompt`: string 
+* `text`: string (or null when it’s a picture) 
+* `source`: string 
+* `shorthand`: string table 
+* `details`: string 
+* `submitter`: string 
+* `tags`: string table
+
+We’ll see how to make a question with a picture in a bit. You can find the tags here.
+
+# How to make a question
+
+Since the format is the same everytime, you can use this template as the basis of your questions :
+
+```
+{
+  "prompt": "",
+  "text": "",
+  "source": [
+    ""
+  ],
+  "shorthand": [],
+  "details": "",
+  "submitter": "",
+  "tags": [
+    ""
+  ]
+}
+```
+
+With the quotation marks already in place, you just have to fill the blanks :
+
+```
+{
+  "prompt": "What movie is this quote taken from?",
+  "text": "Run, Forrest, run!",
+  "source": [
+    "Forrest Gump"
+  ],
+  "shorthand": [],
+  "details": "Here is a nice information about Forrest Gump",
+  "submitter": "Macadelic",
+  "tags": [
+    "Movies"
+  ]
+}
+```
+
+And here’s what it looks like :
+
+(capture d’écran)
+
+And the details :
+
+(capture d’écran)
+
+In this example, there was no need for a shorhand : the movie is never called `FG` or `Gump`, but `Forrest Gump`.
+As for the tags, I only added `Movies`, but there can be more than one, and you can add the `Mainstream` tag for example :
+
+```
+{
+  "prompt": "What movie is this quote taken from?",
+  "text": "Run, Forrest, run!",
+  "source": [
+    "Forrest Gump"
+  ],
+  "shorthand": [],
+  "details": "Here is a nice information about Forrest Gump",
+  "submitter": "Macadelic",
+  "tags": [
+    "Movies",
+    "Mainstream"
+  ]
+}
+```
+
+A new tag has been added to the table, so do not forget the comma between the tags, though not after the last one :
+
+This is correct :
+
+```
+  "tags": [
+    "Movies",
+    "Mainstream"
+  ]
+```
+
+This isn’t :
+
+```
+  "tags": [
+    "Movies",
+    "Mainstream",
+  ]
+```
+
+# How to create the file :
+
+In order to export your question before you send it to one of the `Editeurs PopSauce` (Game content editors), you’ll have to save it in a file with a `.json` extension.
+
+I’d advise you to instal Visual Studio Code (vscode), the software we’ll use in this tutorial.
+
+As you instal it, make sure you have the following checkboxes ticked :
+
+(capture d’écran)
+
+Once installed, create a "PopSauce questions" folder, and open it with vscode :
+
+(capture d’écran)
+
+Now, you can start typing your questions.
+
+First, create a new `.json` file :
+
+(capture d’écran)
+
+WARNING : filenames must follow a specific rule : they have to be typed in camelCase. This means that the first letter must be a lowercase character, and each new word must start with a capital letter, with no space between. For example, Forrest Gump’s filename will be `forrestGump_1.json`. A Hat In Time will be `aHatInTime_1.json`.
+
+Here’s what it’ll look like.
+
+(capture d’écran)
+
+You can type your question from the last step in the file :
+
+(capture d’écran)
+
+Then, save it (you can use the CTRL + S shortcut).
+
+Your first question is done !
+
+WARNING : if you create several question on the same subject, you need to add _1, _2, etc. at the end.
+Here is an example with `Animal Crossing` questions :
+
+(capture d’écran)
+
+# Pictures
+
+If you want to create a question based on a picture, you’ll have to type `null` in the `text` key.
+
+```
+[EXEMPLE DE QUESTION A IMAGE]
+```
+
+When the `text` key is `null`, you have to put the picture and the question in the same folder, and with the same name. If your question is about Naruto, the filename of the question will be `naruto_1.json`, and the picture `naruto_1.jpg`.
+
+A few rules you have to follow :
+
+* Each picture has to have the same name as the question
+* The pictures need a specific extension : .png, .jpg or .svg
+* The picture’s size must be somewhere between 512x512 and 1024x1024
+
+This is what it should look like in vsc :
+
+(capture d’écran)
+
+And here’s an example :
+
+# Export your question
+
+Once you’re ready to send your questions, move them all to your `Popsauce Questions` folder, which should look like this :
+
+(capture d’écran)
+
+We recommand that you compress the file.
+
+This will allow you to send everything using a single `questions.zip` file
+To do so, all you have to do is to right click on your folder : `Envoyer vers` => `Dossier compressé`
+A new file with a `.zip` extension will appear next to your folder, and all you have to do is send it to an `Editeurs PopSauce` (Game content editors) with a purple name on JKLM’ discord.
+
+Discord JKLM: https://discord.gg/xfKHS2svzq 
+
+# Tags
+```
+1940s
+1950s
+1960s
+1970s
+1980s
+1990s
+Animated movies
+Anime & Manga
+Architecture
+Art
+Brands
+Cartoons
+Comic books
+Easy
+Flags
+French
+Geography
+Hard
+Indie games
+Internet & Memes
+Literature
+Logos
+Mainstream
+Medium
+Movies
+Music
+Nature
+Personalities
+Pokémon
+Rap
+Retro games
+Series
+Software & Apps
+Sport
+Streaming & Vidéo
+Superheroes
+TV Shows
+Technology
+Video games
+Videos & Streams
+```
