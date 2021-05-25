@@ -99,13 +99,13 @@ With the quotation marks already in place, you just have to fill the blanks :
 
 ```
 {
-  "prompt": "What movie is this quote taken from?",
-  "text": "Run, Forrest, run!",
+  "prompt": "What movie is this taken from?",
+  "text": "Houston - we have a problem!",
   "source": [
-    "Forrest Gump"
+    "Apollo 13"
   ],
   "shorthand": [],
-  "details": "Here is a nice information about Forrest Gump",
+  "details": "Here is a nice information about Apollo 13",
   "submitter": "Macadelic",
   "tags": [
     "Movies"
@@ -115,24 +115,20 @@ With the quotation marks already in place, you just have to fill the blanks :
 
 And here’s what it looks like :
 
-(capture d’écran)
+![apollo13](https://user-images.githubusercontent.com/80288308/119541573-da46a280-bd8e-11eb-9ae6-c0b70aaea77a.jpg)
 
-And the details :
-
-(capture d’écran)
-
-In this example, there was no need for a shorhand : the movie is never called `FG` or `Gump`, but `Forrest Gump`.
+In this example, there was no need for a shorhand : the movie is never called `A13` or `Apollo`, but `Apollo 13`.
 As for the tags, I only added `Movies`, but there can be more than one, and you can add the `Mainstream` tag for example :
 
 ```
 {
-  "prompt": "What movie is this quote taken from?",
-  "text": "Run, Forrest, run!",
+  "prompt": "What movie is this taken from?",
+  "text": "Houston - we have a problem!",
   "source": [
-    "Forrest Gump"
+    "Apollo 13"
   ],
   "shorthand": [],
-  "details": "Here is a nice information about Forrest Gump",
+  "details": "Here is a nice information about Apollo 13",
   "submitter": "Macadelic",
   "tags": [
     "Movies",
@@ -167,19 +163,19 @@ In order to export your question before you send it to one of the `Editeurs PopS
 
 I’d advise you to instal Visual Studio Code (vscode), the software we’ll use in this tutorial.
 
-As you instal it, make sure you have the following checkboxes ticked :
+As you install it, make sure you have the following checkboxes ticked :
 
-(capture d’écran)
+![vscInstal](https://user-images.githubusercontent.com/80288308/119541985-550fbd80-bd8f-11eb-9838-d05cac206647.png)
 
 Once installed, create a "PopSauce questions" folder, and open it with vscode :
 
-(capture d’écran)
+![openWithVSC](https://user-images.githubusercontent.com/80288308/119542111-753f7c80-bd8f-11eb-9855-92c7a95ee3d6.png)
 
 Now, you can start typing your questions.
 
 First, create a new `.json` file :
 
-(capture d’écran)
+![newFile](https://user-images.githubusercontent.com/80288308/119542180-86888900-bd8f-11eb-9057-25cf5d420e2e.png)
 
 WARNING : filenames must follow a specific rule : they have to be typed in camelCase. This means that the first letter must be a lowercase character, and each new word must start with a capital letter, with no space between. For example, Forrest Gump’s filename will be `forrestGump_1.json`. A Hat In Time will be `aHatInTime_1.json`.
 
@@ -198,7 +194,7 @@ Your first question is done !
 WARNING : if you create several question on the same subject, you need to add _1, _2, etc. at the end.
 Here is an example with `Animal Crossing` questions :
 
-(capture d’écran)
+![animalCrossing](https://user-images.githubusercontent.com/80288308/119542246-9c964980-bd8f-11eb-93dc-5d0fa6984f03.png)
 
 # Pictures
 
