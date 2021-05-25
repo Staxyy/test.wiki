@@ -6,7 +6,8 @@ Discord server: https://discord.gg/xfKHS2svzq
 
 # Steps
 
-* [[The format of the question|https://github.com/Staxyy/test/wiki/_new#format]]
+* [[The format of the question|https://github.com/Staxyy/test/wiki/Contribute-to-PopSauce-(WIP)#format]]
+* [[How to make a question|https://github.com/Staxyy/test/wiki/Contribute-to-PopSauce-(WIP)#how-to-make-a-question]]
 
 # Format
 
