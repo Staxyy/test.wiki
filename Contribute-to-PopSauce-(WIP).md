@@ -43,7 +43,7 @@ In this exemple, the attributes are : `prompt, text, source, shorthand, details
 
 Each value has to be formatted in a specific way and JSON is very strict about it, each character matters.
 
-Here, we have two types of values: `string` and `tables of string`
+Here, we have two types of values: `string` and `tables of strings`
 
 Here is a `string`:
 
@@ -51,7 +51,7 @@ Here is a `string`:
 "What movie is this taken from?"
 ```
 
-Here is a s`tring table` :
+Here is a `table of strings` :
 
 ```
 [
@@ -61,7 +61,7 @@ Here is a s`tring table` :
 ]
 ```
 
-So in a table of string, you have multiple string. But be careful : commas, quotation marks and brackets are very important, do not forget about those.
+So in a table of strings, you have multiple string. But be careful : commas, quotation marks and brackets are very important, do not forget about those.
 
 There you can find the type of value for each attribute in a popsauce question :
 
