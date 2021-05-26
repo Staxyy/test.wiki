@@ -18,7 +18,7 @@ PopSauce questions are JSON formatted, which is an attribute-value format (meani
   "prompt": "What movie is this taken from?",  
   "text": null,  
   "source": [
-    "1917"
+    "Apollo 13"
   ],
   "shorthand": [],
   "details": "",
@@ -106,7 +106,7 @@ With the quotation marks already in place, you just have to fill the blanks :
   ],
   "shorthand": [],
   "details": "Here is a nice information about Apollo 13",
-  "submitter": "Macadelic",
+  "submitter": "Tom",
   "tags": [
     "Movies"
   ]
@@ -185,7 +185,22 @@ Here’s what it’ll look like.
 
 You can type your question from the last step in the file :
 
-(capture d’écran)
+```
+{
+  "prompt": "What movie is this taken from?",
+  "text": "Houston - we have a problem!",
+  "source": [
+    "Apollo 13"
+  ],
+  "shorthand": [],
+  "details": "Here is a nice information about Apollo 13",
+  "submitter": "Macadelic",
+  "tags": [
+    "Movies",
+    "Mainstream"
+  ]
+}
+```
 
 Then, save it (you can use the CTRL + S shortcut).
 
