@@ -250,9 +250,7 @@ And here’s an example :
 
 # Export your question
 
-Once you’re ready to send your questions, move them all to your `Popsauce Questions` folder, which should look like this :
-
-(capture d’écran)
+Once you’re ready to send your questions, move them all to your `Popsauce Questions` folder.
 
 We recommand that you compress the file.
 
