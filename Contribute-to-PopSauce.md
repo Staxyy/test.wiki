@@ -4,6 +4,8 @@ Website: https://jklm.fun/
 
 Discord server: https://discord.gg/xfKHS2svzq
 
+This guide is based on Madacelic's "Proposition Popsauce", which you can find [[here|https://github.com/macadelic80/jklm/wiki/Proposition-Popsauce]].
+
 # Steps
 
 * [[The format of the question|https://github.com/Staxyy/test/wiki/Contribute-to-PopSauce#format]]
@@ -37,15 +39,15 @@ PopSauce questions are JSON formatted, which is an attribute-value format (meani
 }
 ```
 
-In this exemple, the attributes are : `prompt, text, source, shorthand, details, submitter and tags`. Each one has its own use :
+In this exemple, the attributes are: `prompt, text, source, shorthand, details, submitter and tags`. Each one has its own use:
 
-* `prompt` : The question
-* `text` : The question type (picture or text)
-* `source` : The answer(s)
-* `shorthand` : The acronyms or shorter answers (when enabled)
-* `details` : An anecdote or an information
-* `submitter` : The name of whoever submitted the question
-* `tags` : The question’s tags (Movies, Music, etc...)
+* `prompt`: The question
+* `text`: The question type (picture or text)
+* `source`: The answer(s)
+* `shorthand`: The acronyms or shorter answers (when enabled)
+* `details`: An anecdote or an information
+* `submitter`: The name of whoever submitted the question
+* `tags`: The question’s tags (Movies, Music, etc...)
 
 Each value has to be formatted in a specific way and JSON is very strict about it, each character matters.
 
@@ -57,7 +59,7 @@ Here is a `string`:
 "What movie is this taken from?"
 ```
 
-Here is a `table of strings`:
+And here is a `table of strings`:
 
 ```
 [
@@ -101,7 +103,7 @@ Since the format is the same everytime, you can use this template as the basis o
 }
 ```
 
-With the quotation marks already in place, you just have to fill the blanks:
+With the quotation marks already set up, you just have to fill the blanks:
 
 ```
 {
@@ -135,7 +137,7 @@ As for the tags, I only added `Movies`, but there can be more than one, and you 
   ],
   "shorthand": [],
   "details": "Here is a nice information about Apollo 13",
-  "submitter": "Macadelic",
+  "submitter": "Tom",
   "tags": [
     "Movies",
     "Mainstream"
@@ -143,7 +145,7 @@ As for the tags, I only added `Movies`, but there can be more than one, and you 
 }
 ```
 
-A new tag has been added to the table, so do not forget the comma between the tags, though not after the last one:
+We've added a new tag to the table, so do not forget the comma between the tags, though not after the last one:
 
 This is correct:
 
@@ -183,13 +185,13 @@ First, create a new `.json` file:
 
 ![newFile](https://user-images.githubusercontent.com/80288308/119542180-86888900-bd8f-11eb-9057-25cf5d420e2e.png)
 
-WARNING : filenames must follow a specific rule : they have to be typed in camelCase. This means that the first letter must be a lowercase character, and each new word must start with a capital letter, with no space between. For example, Forrest Gump’s filename will be `forrestGump_1.json`. A Hat In Time will be `aHatInTime_1.json`.
+WARNING : filenames must follow a specific rule: they have to be typed in camelCase. This means that the first letter must be a lowercase character, and each new word must start with a capital letter, with no space between. For example, Forrest Gump’s filename will be `forrestGump_1.json`. A Hat In Time will be `aHatInTime_1.json`.
 
 Here’s what it’ll look like:
 
 ![screenVsc1](https://user-images.githubusercontent.com/80288308/119643610-3b688780-be1c-11eb-985b-db04a4b52dc4.jpg)
 
-You can type your question from the last step in the file:
+You can insert your question from the last step in the file:
 
 ```
 {
@@ -239,7 +241,7 @@ If you want to create a question based on a picture, you’ll have to type `null
 }
 ```
 
-When the `text` attribute is `null`, you have to put the picture and the question in the same folder, and with the same name. If your question is about Naruto, the filename of the question will be `naruto_1.json`, and the picture `naruto_1.jpg`.
+When the `text` attribute is `null`, you have to put the picture and the question in the same folder, both with the same name. If your question is about Naruto, the filename of the question will be `naruto_1.json`, and the picture `naruto_1.jpg`.
 
 A few rules you have to follow :
 
@@ -261,9 +263,9 @@ Once you’re ready to send your questions, move them all to your `PopSauce Ques
 
 We recommand that you compress the file.
 
-This will allow you to send everything using a single `questions.zip` file
-To do so, all you have to do is to right click on your folder : `Send to` => `Compressed folder`
-A new file with a `.zip` extension will appear next to your folder, and all you have to do is send it to an `Editeurs PopSauce` (Game content editors) with a purple name on JKLM’ discord.
+This will allow you to send everything using a single `questions.zip` file.
+To do so, all you have to do is to right click on your folder : `Send to` => `Compressed folder`. (You can also use a third party software, such as WinRAR for example).
+A new file with a `.zip` extension will appear next to your folder, and all you have to do is send it to an `Editeurs PopSauce` (Game content editors) with a purple name on JKLM’s discord.
 
 Discord JKLM: https://discord.gg/xfKHS2svzq 
 
