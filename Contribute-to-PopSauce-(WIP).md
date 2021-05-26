@@ -11,7 +11,7 @@ Discord server: https://discord.gg/xfKHS2svzq
 
 # Format
 
-PopSauce questions are JSON formatted, which is a key-value system (meaning that there is a value un each key). Here is an exemple :
+PopSauce questions are JSON formatted, which is an attribute-value format (meaning that there is a value in each attribute). Here is an exemple :
 
 ```
 {  
@@ -31,7 +31,7 @@ PopSauce questions are JSON formatted, which is a key-value system (meaning that
 }
 ```
 
-In this exemple, the keys are : `prompt, text, source, shorthand, details, submitter and tags`. Each one has its own use :
+In this exemple, the attributes are : `prompt, text, source, shorthand, details, submitter and tags`. Each one has its own use :
 
 * `prompt` : The question
 * `text` : The question type (picture or text)
@@ -63,7 +63,7 @@ Here is a s`tring table` :
 
 So in a table of string, you have multiple string. But be careful : commas, quotation marks and brackets are very important, do not forget about those.
 
-There you can find the type of value for each key in a popsauce question :
+There you can find the type of value for each attribute in a popsauce question :
 
 * `prompt`: string 
 * `text`: string (or null when it’s a picture) 
@@ -181,7 +181,7 @@ WARNING : filenames must follow a specific rule : they have to be typed in cam
 
 Here’s what it’ll look like.
 
-(capture d’écran)
+![screenVsc1](https://user-images.githubusercontent.com/80288308/119643610-3b688780-be1c-11eb-985b-db04a4b52dc4.jpg)
 
 You can type your question from the last step in the file :
 
@@ -198,13 +198,26 @@ Here is an example with `Animal Crossing` questions :
 
 # Pictures
 
-If you want to create a question based on a picture, you’ll have to type `null` in the `text` key.
+If you want to create a question based on a picture, you’ll have to type `null` in the `text` attribute.
 
 ```
-[EXEMPLE DE QUESTION A IMAGE]
+{
+  "prompt": "What anime is this taken from?",
+  "text": null,
+  "source": [
+    "Naruto"
+  ],
+  "shorthand": [],
+  "details": "Naruto wears orange clothes.",
+  "submitter": "Macadelic",
+  "tags": [
+    "Anime & Manga",
+    "Mainstream"
+  ]
+}
 ```
 
-When the `text` key is `null`, you have to put the picture and the question in the same folder, and with the same name. If your question is about Naruto, the filename of the question will be `naruto_1.json`, and the picture `naruto_1.jpg`.
+When the `text` attribute is `null`, you have to put the picture and the question in the same folder, and with the same name. If your question is about Naruto, the filename of the question will be `naruto_1.json`, and the picture `naruto_1.jpg`.
 
 A few rules you have to follow :
 
@@ -214,9 +227,11 @@ A few rules you have to follow :
 
 This is what it should look like in vsc :
 
-(capture d’écran)
+![screenVscImg](https://user-images.githubusercontent.com/80288308/119643296-ddd43b00-be1b-11eb-98dd-c0d85ee7dd11.jpg)
 
 And here’s an example :
+
+![screenImage](https://user-images.githubusercontent.com/80288308/119642716-4c64c900-be1b-11eb-993f-3e4754e02aa5.jpg)
 
 # Export your question
 
