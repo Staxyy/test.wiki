@@ -69,7 +69,7 @@ Here is a `table of strings`:
 
 In a table of strings, you have multiple string. Be careful: commas, quotation marks and brackets are very important, do not forget about those.
 
-Below, you can find the type of value for each attribute in a popsauce question:
+Below, you can find the type of value for each attribute in a PopSauce question:
 
 * `prompt`: string 
 * `text`: string (or null when it’s a picture) 
@@ -212,7 +212,7 @@ Then, save it (you can use the CTRL + S shortcut).
 
 Your first question is done !
 
-WARNING: if you create several question on the same subject, you need to add _2, _3, etc. at the end.
+WARNING: if you create several questions on the same subject, you need to add _2, _3, etc. at the end.
 Here is an example with `Animal Crossing` questions:
 
 ![animalCrossing](https://user-images.githubusercontent.com/80288308/119542246-9c964980-bd8f-11eb-93dc-5d0fa6984f03.png)
@@ -257,7 +257,7 @@ And here’s an example :
 
 # Export your question
 
-Once you’re ready to send your questions, move them all to your `Popsauce Questions` folder.
+Once you’re ready to send your questions, move them all to your `PopSauce Questions` folder.
 
 We recommand that you compress the file.
 
