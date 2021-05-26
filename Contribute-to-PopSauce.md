@@ -202,7 +202,7 @@ You can insert your question from the last step in the file:
   ],
   "shorthand": [],
   "details": "Here is a nice information about Apollo 13",
-  "submitter": "Macadelic",
+  "submitter": "Tom",
   "tags": [
     "Movies",
     "Mainstream"
