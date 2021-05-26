@@ -16,7 +16,7 @@ Discord server: https://discord.gg/xfKHS2svzq
 
 # Format
 
-PopSauce questions are JSON formatted, which is an attribute-value format (meaning that there is a value in each attribute). Here is an exemple :
+PopSauce questions are JSON formatted, which is an attribute-value format (meaning that there is a value for each attribute). Here is an exemple:
 
 ```
 {  
@@ -31,7 +31,8 @@ PopSauce questions are JSON formatted, which is an attribute-value format (meani
   "tags": [
     "Medium",
     "Mainstream",
-    "Movies"
+    "Movies",
+    "1990s"
   ]
 }
 ```
@@ -48,7 +49,7 @@ In this exemple, the attributes are : `prompt, text, source, shorthand, details
 
 Each value has to be formatted in a specific way and JSON is very strict about it, each character matters.
 
-Here, we have two types of values: `string` and `tables of strings`
+Here, we have two types of values: `strings` and `tables of strings`
 
 Here is a `string`:
 
@@ -56,7 +57,7 @@ Here is a `string`:
 "What movie is this taken from?"
 ```
 
-Here is a `table of strings` :
+Here is a `table of strings`:
 
 ```
 [
@@ -66,9 +67,9 @@ Here is a `table of strings` :
 ]
 ```
 
-So in a table of strings, you have multiple string. But be careful : commas, quotation marks and brackets are very important, do not forget about those.
+In a table of strings, you have multiple string. Be careful: commas, quotation marks and brackets are very important, do not forget about those.
 
-There you can find the type of value for each attribute in a popsauce question :
+Below, you can find the type of value for each attribute in a popsauce question:
 
 * `prompt`: string 
 * `text`: string (or null when it’s a picture) 
@@ -78,7 +79,7 @@ There you can find the type of value for each attribute in a popsauce question 
 * `submitter`: string 
 * `tags`: string table
 
-We’ll see how to make a question with a picture in a bit. You can find the tags here.
+We’ll see how to make a question with a picture in a bit. You can find the tags * [[here|https://github.com/Staxyy/test/wiki/Contribute-to-PopSauce#tags]].
 
 # How to make a question
 
