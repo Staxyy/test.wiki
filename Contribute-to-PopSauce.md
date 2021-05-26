@@ -6,8 +6,13 @@ Discord server: https://discord.gg/xfKHS2svzq
 
 # Steps
 
-* [[The format of the question|https://github.com/Staxyy/test/wiki/Contribute-to-PopSauce-(WIP)#format]]
-* [[How to make a question|https://github.com/Staxyy/test/wiki/Contribute-to-PopSauce-(WIP)#how-to-make-a-question]]
+* [[The format of the question|https://github.com/Staxyy/test/wiki/Contribute-to-PopSauce#format]]
+* [[How to make a question|https://github.com/Staxyy/test/wiki/Contribute-to-PopSauce#how-to-make-a-question]]
+* [[How to create the file|https://github.com/Staxyy/test/wiki/Contribute-to-PopSauce#how-to-create-the-file]]
+* [[Questions with pictures|https://github.com/Staxyy/test/wiki/Contribute-to-PopSauce#pictures]]
+* [[How to export your questions|https://github.com/Staxyy/test/wiki/Contribute-to-PopSauce#how-to-make-a-question]]
+* [[List of tags|https://github.com/Staxyy/test/wiki/Contribute-to-PopSauce#how-to-make-a-question]]
+
 
 # Format
 
