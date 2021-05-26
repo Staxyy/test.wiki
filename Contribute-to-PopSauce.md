@@ -12,8 +12,8 @@ This guide is based on Madacelic's "Proposition Popsauce", which you can find [[
 * [[How to make a question|https://github.com/Staxyy/test/wiki/Contribute-to-PopSauce#how-to-make-a-question]]
 * [[How to create the file|https://github.com/Staxyy/test/wiki/Contribute-to-PopSauce#how-to-create-the-file]]
 * [[Questions with a picture|https://github.com/Staxyy/test/wiki/Contribute-to-PopSauce#pictures]]
-* [[How to export your questions|https://github.com/Staxyy/test/wiki/Contribute-to-PopSauce#how-to-make-a-question]]
-* [[List of tags|https://github.com/Staxyy/test/wiki/Contribute-to-PopSauce#how-to-make-a-question]]
+* [[How to export your questions|https://github.com/Staxyy/test/wiki/Contribute-to-PopSauce#export-your-question]]
+* [[List of tags|https://github.com/Staxyy/test/wiki/Contribute-to-PopSauce#tags]]
 
 
 # Format
