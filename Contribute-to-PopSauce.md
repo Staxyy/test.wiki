@@ -79,11 +79,11 @@ Below, you can find the type of value for each attribute in a popsauce question:
 * `submitter`: string 
 * `tags`: string table
 
-We’ll see how to make a question with a picture in a bit. You can find the tags * [[here|https://github.com/Staxyy/test/wiki/Contribute-to-PopSauce#tags]].
+We’ll see how to make a question with a picture in a bit. You can find the tags [[here|https://github.com/Staxyy/test/wiki/Contribute-to-PopSauce#tags]].
 
 # How to make a question
 
-Since the format is the same everytime, you can use this template as the basis of your questions :
+Since the format is the same everytime, you can use this template as the basis of your questions:
 
 ```
 {
@@ -101,7 +101,7 @@ Since the format is the same everytime, you can use this template as the basis o
 }
 ```
 
-With the quotation marks already in place, you just have to fill the blanks :
+With the quotation marks already in place, you just have to fill the blanks:
 
 ```
 {
@@ -119,11 +119,11 @@ With the quotation marks already in place, you just have to fill the blanks :
 }
 ```
 
-And here’s what it looks like :
+And here’s what it looks like:
 
 ![apollo13](https://user-images.githubusercontent.com/80288308/119541573-da46a280-bd8e-11eb-9ae6-c0b70aaea77a.jpg)
 
-In this example, there was no need for a shorhand : the movie is never called `A13` or `Apollo`, but `Apollo 13`.
+In this example, there was no need for a shorhand: the movie is never called `A13` or `Apollo`, but always `Apollo 13`.
 As for the tags, I only added `Movies`, but there can be more than one, and you can add the `Mainstream` tag for example :
 
 ```
@@ -143,9 +143,9 @@ As for the tags, I only added `Movies`, but there can be more than one, and you 
 }
 ```
 
-A new tag has been added to the table, so do not forget the comma between the tags, though not after the last one :
+A new tag has been added to the table, so do not forget the comma between the tags, though not after the last one:
 
-This is correct :
+This is correct:
 
 ```
   "tags": [
@@ -154,7 +154,7 @@ This is correct :
   ]
 ```
 
-This isn’t :
+This isn't:
 
 ```
   "tags": [
@@ -163,33 +163,33 @@ This isn’t :
   ]
 ```
 
-# How to create the file :
+# How to create the file
 
 In order to export your question before you send it to one of the `Editeurs PopSauce` (Game content editors), you’ll have to save it in a file with a `.json` extension.
 
 I’d advise you to instal Visual Studio Code (vscode), the software we’ll use in this tutorial.
 
-As you install it, make sure you have the following checkboxes ticked :
+As you install it, make sure you have the following checkboxes ticked:
 
 ![vscInstal](https://user-images.githubusercontent.com/80288308/119541985-550fbd80-bd8f-11eb-9838-d05cac206647.png)
 
-Once installed, create a "PopSauce questions" folder, and open it with vscode :
+Once installed, create a "PopSauce questions" folder, and open it with vscode:
 
 ![openWithVSC](https://user-images.githubusercontent.com/80288308/119542111-753f7c80-bd8f-11eb-9855-92c7a95ee3d6.png)
 
 Now, you can start typing your questions.
 
-First, create a new `.json` file :
+First, create a new `.json` file:
 
 ![newFile](https://user-images.githubusercontent.com/80288308/119542180-86888900-bd8f-11eb-9057-25cf5d420e2e.png)
 
 WARNING : filenames must follow a specific rule : they have to be typed in camelCase. This means that the first letter must be a lowercase character, and each new word must start with a capital letter, with no space between. For example, Forrest Gump’s filename will be `forrestGump_1.json`. A Hat In Time will be `aHatInTime_1.json`.
 
-Here’s what it’ll look like.
+Here’s what it’ll look like:
 
 ![screenVsc1](https://user-images.githubusercontent.com/80288308/119643610-3b688780-be1c-11eb-985b-db04a4b52dc4.jpg)
 
-You can type your question from the last step in the file :
+You can type your question from the last step in the file:
 
 ```
 {
@@ -212,14 +212,15 @@ Then, save it (you can use the CTRL + S shortcut).
 
 Your first question is done !
 
-WARNING : if you create several question on the same subject, you need to add _1, _2, etc. at the end.
-Here is an example with `Animal Crossing` questions :
+WARNING: if you create several question on the same subject, you need to add _2, _3, etc. at the end.
+Here is an example with `Animal Crossing` questions:
 
 ![animalCrossing](https://user-images.githubusercontent.com/80288308/119542246-9c964980-bd8f-11eb-93dc-5d0fa6984f03.png)
 
 # Pictures
 
 If you want to create a question based on a picture, you’ll have to type `null` in the `text` attribute.
+
 
 ```
 {
@@ -243,8 +244,8 @@ When the `text` attribute is `null`, you have to put the picture and the questio
 A few rules you have to follow :
 
 * Each picture has to have the same name as the question
-* The pictures need a specific extension : .png, .jpg or .svg
-* The picture’s size must be somewhere between 512x512 and 1024x1024
+* The picture needs a specific extension : .png, .jpg or .svg (other extensions do not work)
+* The picture’s size must be somewhere between 512x512 and 1024x1024 pixels
 
 This is what it should look like in vsc :
 
