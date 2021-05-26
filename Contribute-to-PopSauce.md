@@ -262,7 +262,7 @@ Once you’re ready to send your questions, move them all to your `Popsauce Ques
 We recommand that you compress the file.
 
 This will allow you to send everything using a single `questions.zip` file
-To do so, all you have to do is to right click on your folder : `Envoyer vers` => `Dossier compressé`
+To do so, all you have to do is to right click on your folder : `Send to` => `Compressed folder`
 A new file with a `.zip` extension will appear next to your folder, and all you have to do is send it to an `Editeurs PopSauce` (Game content editors) with a purple name on JKLM’ discord.
 
 Discord JKLM: https://discord.gg/xfKHS2svzq 
