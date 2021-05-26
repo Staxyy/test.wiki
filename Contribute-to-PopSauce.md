@@ -18,7 +18,7 @@ This guide is based on Madacelic's "Proposition Popsauce", which you can find [[
 
 # Format
 
-PopSauce questions are JSON formatted, which is an attribute-value format (meaning that there is a value for each attribute). Here is an exemple:
+PopSauce questions are JSON formatted, which is a key-value format (meaning that there is a value for each key). Here is an example:
 
 ```
 {  
@@ -39,7 +39,7 @@ PopSauce questions are JSON formatted, which is an attribute-value format (meani
 }
 ```
 
-In this exemple, the attributes are: `prompt, text, source, shorthand, details, submitter and tags`. Each one has its own use:
+In this example, the keys are: `prompt, text, source, shorthand, details, submitter and tags`. Each one has its own use:
 
 * `prompt`: The question
 * `text`: The question type (picture or text)
@@ -51,7 +51,7 @@ In this exemple, the attributes are: `prompt, text, source, shorthand, details, 
 
 Each value has to be formatted in a specific way and JSON is very strict about it, each character matters.
 
-Here, we have two types of values: `strings` and `tables of strings`
+Here, we have two types of values: `strings` and `array of strings`
 
 Here is a `string`:
 
@@ -59,7 +59,7 @@ Here is a `string`:
 "What movie is this taken from?"
 ```
 
-And here is a `table of strings`:
+And here is a `array of strings`:
 
 ```
 [
@@ -69,17 +69,17 @@ And here is a `table of strings`:
 ]
 ```
 
-In a table of strings, you have multiple string. Be careful: commas, quotation marks and brackets are very important, do not forget about those.
+In a array of strings, you have multiple string. Be careful: commas, quotation marks and brackets are very important, do not forget about those.
 
-Below, you can find the type of value for each attribute in a PopSauce question:
+Below, you can find the type of value for each key in a PopSauce question:
 
 * `prompt`: string 
 * `text`: string (or null when it’s a picture) 
 * `source`: string 
-* `shorthand`: string table 
+* `shorthand`: array of strings 
 * `details`: string 
 * `submitter`: string 
-* `tags`: string table
+* `tags`: array of strings
 
 We’ll see how to make a question with a picture in a bit. You can find the tags [[here|https://github.com/Staxyy/test/wiki/Contribute-to-PopSauce#tags]].
 
@@ -125,7 +125,7 @@ And here’s what it looks like:
 
 ![apollo13](https://user-images.githubusercontent.com/80288308/119541573-da46a280-bd8e-11eb-9ae6-c0b70aaea77a.jpg)
 
-In this example, there was no need for a shorhand: the movie is never called `A13` or `Apollo`, but always `Apollo 13`.
+In this example, there was no need for a shorthand: the movie is never called `A13` or `Apollo`, but always `Apollo 13`.
 As for the tags, I only added `Movies`, but there can be more than one, and you can add the `Mainstream` tag for example :
 
 ```
@@ -145,7 +145,7 @@ As for the tags, I only added `Movies`, but there can be more than one, and you 
 }
 ```
 
-We've added a new tag to the table, so do not forget the comma between the tags, though not after the last one:
+We've added a new tag to the array, so do not forget the comma between the tags, though not after the last one:
 
 This is correct:
 
@@ -169,7 +169,7 @@ This isn't:
 
 In order to export your question before you send it to one of the `Editeurs PopSauce` (Game content editors), you’ll have to save it in a file with a `.json` extension.
 
-I’d advise you to instal Visual Studio Code (vscode), the software we’ll use in this tutorial.
+I’d advise you to install Visual Studio Code (vscode), the software we’ll use in this tutorial.
 
 As you install it, make sure you have the following checkboxes ticked:
 
@@ -221,7 +221,7 @@ Here is an example with `Animal Crossing` questions:
 
 # Pictures
 
-If you want to create a question based on a picture, you’ll have to type `null` in the `text` attribute.
+If you want to create a question based on a picture, you’ll have to type `null` in the `text` key.
 
 
 ```
@@ -241,7 +241,7 @@ If you want to create a question based on a picture, you’ll have to type `null
 }
 ```
 
-When the `text` attribute is `null`, you have to put the picture and the question in the same folder, both with the same name. If your question is about Naruto, the filename of the question will be `naruto_1.json`, and the picture `naruto_1.jpg`.
+When the `text` key is `null`, you have to put the picture and the question in the same folder, both with the same name. If your question is about Naruto, the filename of the question will be `naruto_1.json`, and the picture `naruto_1.jpg`.
 
 A few rules you have to follow :
 
