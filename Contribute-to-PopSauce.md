@@ -291,6 +291,7 @@ Geography
 Hard
 Indie games
 Internet & Memes
+K-pop
 Literature
 Logos
 Mainstream
